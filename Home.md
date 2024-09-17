@@ -21,6 +21,7 @@ Check the Wiki's tutorials!
 
 ## Citing
 
-If you found this work useful, please cite us:
+If you found this work useful, please cite us:    
+
 [Mendes, A. _et al._ (2024) Structural Repetition Detector: multi-scale quantitative mapping of molecular complexes through microscopy. _Biorxiv_. DOI: 10.1101/2024.09.16.613204
 ](https://www.biorxiv.org/content/10.1101/2024.09.16.613204v1)
