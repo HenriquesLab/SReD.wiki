@@ -17,7 +17,7 @@ SReD uses custom sampling schemes and correlation metrics to compute Repetition 
 
 ## How to use SReD?
 
-Check the Wiki's tutorials!
+Check the following Wiki pages!
 
 ## Citing
 
